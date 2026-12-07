@@ -1,10 +1,3 @@
-## Note
-
-I'm looking to continue this research in a graduate lab working on
-retrieval-augmented generation and long-context reasoning — if the work
-is relevant to yours, I'd be happy to share the full thesis and discuss
-it: [danialxbaitakov@gmail.com](mailto:danialxbaitakov@gmail.com)
-
 ## Overview
 
 This project contains my original [thesis defense presentation](presentation.pdf).
